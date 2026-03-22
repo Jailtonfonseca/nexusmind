@@ -1,0 +1,29 @@
+# NexusMind Backend Dependencies
+# ================================
+
+# Core Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Async HTTP Client (for LLM providers)
+httpx>=0.26.0
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+
+# Vector Database (optional)
+qdrant-client>=1.7.0
+
+# Caching
+redis>=5.0.0
+
+# Utilities
+python-multipart>=0.0.6
+python-jose>=3.3.0
+passlib>=1.7.4
+
+# System
+psutil>=5.9.0
